@@ -1,13 +1,13 @@
 # 23.3
 
-A staged workout pairing wall climbs, double-unders, and an ever-heavier snatch, later swapping the wall climbs for strict handstand push-ups as the blocks continue.
+A staged workout pairing wall walks, double-unders, and an ever-heavier snatch, later swapping the wall walks for strict handstand push-ups as the blocks continue.
 
 **0:00-6:00**
 **For Time**
-  5 Wall Climb
+  5 Wall Walk
   50 Double Under
   15 Snatch (95lb/65lb)
-  5 Wall Climb
+  5 Wall Walk
   50 Double Under
   12 Snatch (135lb/95lb)
 

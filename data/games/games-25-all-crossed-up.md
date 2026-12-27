@@ -1,9 +1,9 @@
 # All Crossed Up
 
-A chipper of wall climbs, heavy dumbbell shoulder-to-overhead, crossover single-unders, and toes-to-bar, repeated across three waves.
+A chipper of wall walks, heavy dumbbell shoulder-to-overhead, crossover single-unders, and toes-to-bar, repeated across three waves.
 
 **For Time**
-  20 Wall Climb
+  20 Wall Walk
   10 Dumbbell Shoulder To Overhead (100lb/70lb)
   20 Crossover Single Under
   30 Toes To Bar

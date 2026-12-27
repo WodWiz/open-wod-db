@@ -15,7 +15,7 @@ import os
 from wod_descriptions import DESCRIPTIONS
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-TODAY = "2026-10-16"
+TODAY = "2026-12-27"
 
 
 def main():
