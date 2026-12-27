@@ -75,8 +75,8 @@
     "barbell",
     "gymnastics"
   ],
-  "description": "A chipper repeating wall climbs before each of four different movements (rowing, a deadlift set, a clean set, and a snatch set) bookended by matching rowing pieces.",
+  "description": "A chipper repeating wall walks before each of four different movements (rowing, a deadlift set, a clean set, and a snatch set) bookended by matching rowing pieces.",
   "source_notes": "games.crossfit.com/workouts/open/2025/3 (official CrossFit Games Open workout), retrieved 2026-07-09",
   "schema_version": "1.1",
-  "last_updated": "2026-10-16"
+  "last_updated": "2026-12-27"
 }

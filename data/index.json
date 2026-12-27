@@ -8319,10 +8319,10 @@
         "gymnastics",
         "ladder"
       ],
-      "description": "A mirrored descending ladder (10 down to 1) of wall climbs and heavy thrusters.",
+      "description": "A mirrored descending ladder (10 down to 1) of wall walks and heavy thrusters.",
       "source_notes": "games.crossfit.com/workouts/games/2021/4 (official CrossFit Games event), retrieved 2026-07-09",
       "schema_version": "1.1",
-      "last_updated": "2026-08-25"
+      "last_updated": "2026-12-27"
     },
     {
       "id": "games-21-event-5",
@@ -10698,10 +10698,10 @@
         "gymnastics",
         "jump-rope"
       ],
-      "description": "A chipper of wall climbs, heavy dumbbell shoulder-to-overhead, crossover single-unders, and toes-to-bar, repeated across three waves.",
+      "description": "A chipper of wall walks, heavy dumbbell shoulder-to-overhead, crossover single-unders, and toes-to-bar, repeated across three waves.",
       "source_notes": "games.crossfit.com/workouts/games/2025/2 (official CrossFit Games event), retrieved 2026-07-09",
       "schema_version": "1.1",
-      "last_updated": "2026-08-25"
+      "last_updated": "2026-12-27"
     },
     {
       "id": "games-25-atlas",
@@ -12706,10 +12706,10 @@
         "bodyweight",
         "7-rounds"
       ],
-      "description": "Seven rounds of an ascending four-movement combo (3 forward rolls, 5 wall climbs, 7 toes-to-bar, and 9 box jumps) repeated as a fixed circuit rather than building further each round.",
+      "description": "Seven rounds of an ascending four-movement combo (3 forward rolls, 5 wall walks, 7 toes-to-bar, and 9 box jumps) repeated as a fixed circuit rather than building further each round.",
       "source_notes": "crossfit.com/benchmark/adrian (official CrossFit Hero WOD page), retrieved 2026-07-09",
       "schema_version": "1.0",
-      "last_updated": "2026-10-16"
+      "last_updated": "2026-12-27"
     },
     {
       "id": "alexander",
@@ -23867,10 +23867,10 @@
         "bodyweight",
         "gymnastics"
       ],
-      "description": "An ascending couplet of wall climbs and double-unders, both climbing through the same six-step scheme.",
+      "description": "An ascending couplet of wall walks and double-unders, both climbing through the same six-step scheme.",
       "source_notes": "games.crossfit.com/workouts/open/2021/1 (official CrossFit Games Open workout), retrieved 2026-07-09; bodyweight only, no Rx load",
       "schema_version": "1.1",
-      "last_updated": "2026-08-25"
+      "last_updated": "2026-12-27"
     },
     {
       "id": "open-21-2",
@@ -24113,10 +24113,10 @@
         "dumbbell",
         "gymnastics"
       ],
-      "description": "A 15-minute AMRAP of wall climbs, dumbbell snatches, and box jump-overs.",
+      "description": "A 15-minute AMRAP of wall walks, dumbbell snatches, and box jump-overs.",
       "source_notes": "games.crossfit.com/workouts/open/2022/1 (official CrossFit Games Open workout), retrieved 2026-07-09",
       "schema_version": "1.1",
-      "last_updated": "2026-08-25"
+      "last_updated": "2026-12-27"
     },
     {
       "id": "open-22-2",
@@ -24416,10 +24416,10 @@
         "barbell",
         "gymnastics"
       ],
-      "description": "A staged workout pairing wall climbs, double-unders, and an ever-heavier snatch, later swapping the wall climbs for strict handstand push-ups as the blocks continue.",
+      "description": "A staged workout pairing wall walks, double-unders, and an ever-heavier snatch, later swapping the wall walks for strict handstand push-ups as the blocks continue.",
       "source_notes": "games.crossfit.com/workouts/open/2023/3 (official CrossFit Games Open workout), retrieved 2026-07-09",
       "schema_version": "1.1",
-      "last_updated": "2026-08-25",
+      "last_updated": "2026-12-27",
       "segments": [
         {
           "label": "0:00-6:00",
@@ -24907,10 +24907,10 @@
         "barbell",
         "gymnastics"
       ],
-      "description": "A chipper repeating wall climbs before each of four different movements (rowing, a deadlift set, a clean set, and a snatch set) bookended by matching rowing pieces.",
+      "description": "A chipper repeating wall walks before each of four different movements (rowing, a deadlift set, a clean set, and a snatch set) bookended by matching rowing pieces.",
       "source_notes": "games.crossfit.com/workouts/open/2025/3 (official CrossFit Games Open workout), retrieved 2026-07-09",
       "schema_version": "1.1",
-      "last_updated": "2026-10-16"
+      "last_updated": "2026-12-27"
     },
     {
       "id": "open-26-1",

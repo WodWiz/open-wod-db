@@ -5741,7 +5741,7 @@
     },
     {
       "id": "wall-climb",
-      "name": "Wall Climb",
+      "name": "Wall Walk",
       "category": "gymnastics",
       "equipment": [],
       "patterns": [
@@ -5749,7 +5749,7 @@
         "gymnastics"
       ],
       "aliases": [
-        "wall walk"
+        "wall climb"
       ],
       "workouts": [
         "adrian",

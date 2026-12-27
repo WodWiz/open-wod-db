@@ -1,9 +1,9 @@
 # 22.1
 
-A 15-minute AMRAP of wall climbs, dumbbell snatches, and box jump-overs.
+A 15-minute AMRAP of wall walks, dumbbell snatches, and box jump-overs.
 
 **AMRAP 15 min**
-  3 Wall Climb
+  3 Wall Walk
   12 Dumbbell Snatch (50lb/35lb)
   15 Box Jump Over
 

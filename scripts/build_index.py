@@ -1,5 +1,7 @@
 import json, os, glob
 
+from movement_names import movement_name
+
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "data")
 
@@ -11,7 +13,7 @@ def same_scheme(movements):
     return len(set(reps)) == 1 and reps[0] is not None
 
 def format_movement_line(m):
-    name = title(m["exercise"])
+    name = movement_name(m["exercise"])
     loads = [v for v in (m["load"].get("rx_male"), m["load"].get("rx_female")) if v] if m.get("load") else []
     load = " (" + "/".join(loads) + ")" if loads else ""
     dist = f" {m['distance_m']}m" if m.get("distance_m") else ""
@@ -33,7 +35,7 @@ def render_block(fmt, meta, movements):
         for m in movements:
             loads = [v for v in (m["load"].get("rx_male"), m["load"].get("rx_female")) if v] if m.get("load") else []
             load = " (" + "/".join(loads) + ")" if loads else ""
-            lines.append(f"  {title(m['exercise'])}{load}")
+            lines.append(f"  {movement_name(m['exercise'])}{load}")
     else:
         meta = meta or {}
         interval_header = f"**{meta.get('rounds','?')} rounds for time**"

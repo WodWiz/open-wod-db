@@ -1,5 +1,7 @@
 import json, os, glob
 
+from movement_names import movement_name
+
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "data")
 
@@ -317,7 +319,7 @@ ALIASES = {
     "overhead-squat": ["ohs"],
     "american-kettlebell-swing": ["kettlebell swing (american)"],
     "russian-kettlebell-swing": ["kettlebell swing (russian)"],
-    "wall-climb": ["wall walk"],
+    "wall-climb": ["wall climb"],
     "goblet-squat": ["kettlebell goblet squat"],
     "devils-press": ["devil's press"],
     "ab-mat-sit-up": ["abmat sit-up"],
@@ -604,10 +606,6 @@ for _slug, _aliases in ALIAS_ADDITIONS.items():
     ALIASES[_slug] = ALIASES.get(_slug, []) + _aliases
 
 
-def title(s):
-    return " ".join(w.capitalize() for w in s.split("-"))
-
-
 def build_category_map():
     category = {}
     for cat, slugs in GROUPS.items():
@@ -652,7 +650,7 @@ def main():
 
     movements = [{
         "id": slug,
-        "name": title(slug),
+        "name": movement_name(slug),
         "category": cat,
         "equipment": EQUIPMENT[cat],
         "patterns": PATTERNS[slug],
